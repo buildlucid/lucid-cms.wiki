@@ -7,7 +7,7 @@ We use the changeset package to handle package versioning and publishing. These 
 - Select the packages you wish to update the versions of.
 - Check the changes with `npx changeset status --verbose`.
 - If you're happy with the changes run `npx changeset version`.
-- If you're updating a plugin, manually bump the @protoheadless/core version and update the supported headless version on the plugin export.
+- If you're updating a plugin, manually bump the @lucidcms/core version and update the supported headless version on the plugin export.
 - Run `npm run build`.
 - Commit the changes.
 - Create a pull request for `develop` and `master`.
